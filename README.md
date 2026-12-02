@@ -64,7 +64,7 @@ This repository is updated progressively as each module's notes are fully docume
 | 27 | [Documentation & Reporting](CPTS-Job-Role-Path/27-Documentation-and-Reporting/) | ⬜ |
 | 28 | [Attacking Enterprise Networks](CPTS-Job-Role-Path/28-Attacking-Enterprise-Networks/) | ⬜ |
 
-Currently working through: **05 - Information Gathering - Web Edition**
+Currently working through: **05 - Information Gathering - Web Edition** (2 / 19 sections completed; Introduction and WHOIS documented in the repository).
 
 ## Platform
 
