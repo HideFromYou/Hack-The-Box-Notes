@@ -5,7 +5,7 @@
 Notes from the Hack The Box Academy **Information Gathering - Web Edition** module.
 
 **HTB progress:** 6 / 19 sections completed (31.58%).  
-**Repository documentation:** 5 sections documented (01–04 and 06); Section 05 is awaiting its source material.
+**Repository documentation:** Sections 01–06 documented.
 
 ## Lessons
 
@@ -15,7 +15,7 @@ Notes from the Hack The Box Academy **Information Gathering - Web Edition** modu
 | 02 | [WHOIS](02-WHOIS/README.md) | Completed |
 | 03 | [Utilising WHOIS](03-Utilising-WHOIS/README.md) | Completed |
 | 04 | [DNS](04-DNS/README.md) | Documented |
-| 05 | Source material needed | Not documented |
+| 05 | [Digging DNS](05-Digging-DNS/README.md) | Documented |
 | 06 | [Subdomains](06-Subdomains/README.md) | Documented |
 | 07–19 | Upcoming sections | Not started |
 
@@ -36,7 +36,11 @@ Notes from the Hack The Box Academy **Information Gathering - Web Edition** modu
 - `grep`
 - `dig`
 - `host`
-- `dnsenum` (introduced in the next section)
+- `dnsenum`
+- `nslookup`
+- `fierce`
+- `dnsrecon`
+- `theHarvester`
 
 ## Key Takeaways
 
