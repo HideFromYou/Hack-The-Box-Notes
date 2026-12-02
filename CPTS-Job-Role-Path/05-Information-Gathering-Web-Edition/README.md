@@ -4,7 +4,8 @@
 
 Notes from the Hack The Box Academy **Information Gathering - Web Edition** module.
 
-**HTB progress:** 3 / 19 sections completed (15.79%).
+**HTB progress:** 6 / 19 sections completed (31.58%).  
+**Repository documentation:** 5 sections documented (01–04 and 06); Section 05 is awaiting its source material.
 
 ## Lessons
 
@@ -13,13 +14,18 @@ Notes from the Hack The Box Academy **Information Gathering - Web Edition** modu
 | 01 | [Introduction](01-Introduction/README.md) | Completed |
 | 02 | [WHOIS](02-WHOIS/README.md) | Completed |
 | 03 | [Utilising WHOIS](03-Utilising-WHOIS/README.md) | Completed |
-| 04–19 | Upcoming sections | Not started |
+| 04 | [DNS](04-DNS/README.md) | Documented |
+| 05 | Source material needed | Not documented |
+| 06 | [Subdomains](06-Subdomains/README.md) | Documented |
+| 07–19 | Upcoming sections | Not started |
 
 ## Skills Practiced
 
 - Distinguishing active and passive reconnaissance.
 - Identifying assets, exposed information, and attack-surface clues.
 - Querying WHOIS registration data from the terminal.
+- Understanding DNS resolution, hosts files, DNS zones, and common DNS record types.
+- Distinguishing active and passive subdomain enumeration techniques.
 - Interpreting registrar, registration dates, name servers, domain status, and DNSSEC fields.
 - Using WHOIS in phishing investigations, malware analysis, and threat intelligence.
 - Correlating registration patterns and shared DNS infrastructure while distinguishing indicators from proof.
@@ -28,6 +34,9 @@ Notes from the Hack The Box Academy **Information Gathering - Web Edition** modu
 
 - `whois`
 - `grep`
+- `dig`
+- `host`
+- `dnsenum` (introduced in the next section)
 
 ## Key Takeaways
 
@@ -38,3 +47,4 @@ Notes from the Hack The Box Academy **Information Gathering - Web Edition** modu
 - WHOIS data can support investigations of phishing domains, malware C2 infrastructure, and threat actor infrastructure.
 - Name-server information can guide further infrastructure reconnaissance, but does not by itself identify the web-hosting provider.
 - WHOIS observations should be correlated with other evidence before drawing conclusions.
+- DNS records and subdomain discovery expand the picture of a target's externally visible infrastructure; findings require validation.
