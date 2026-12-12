@@ -4,8 +4,8 @@
 
 Notes from the Hack The Box Academy **Information Gathering - Web Edition** module.
 
-**HTB progress:** 7 / 19 sections completed (36.84%).  
-**Repository documentation:** Sections 01–07 documented.
+**HTB progress:** 8 / 19 sections completed (42.11%).  
+**Repository documentation:** Sections 01–08 documented.
 
 ## Lessons
 
@@ -18,7 +18,8 @@ Notes from the Hack The Box Academy **Information Gathering - Web Edition** modu
 | 05 | [Digging DNS](05-Digging-DNS/README.md) | Documented |
 | 06 | [Subdomains](06-Subdomains/README.md) | Documented |
 | 07 | [Subdomain Bruteforcing](07-Subdomain-Bruteforcing/README.md) | Documented |
-| 08–19 | Upcoming sections | Not started |
+| 08 | [DNS Zone Transfers](08-DNS-Zone-Transfers/README.md) | Documented |
+| 09–19 | Upcoming sections | Not started |
 
 ## Skills Practiced
 
